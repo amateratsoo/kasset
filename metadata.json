@@ -1,0 +1,6 @@
+{
+  "name": "Kasset — Retro Skeuomorphic Music Deck",
+  "description": "A personal retro-futuristic skeuomorphic music player with YouTube playback, Spotify-to-YouTube routing, seamless queue autoplay, playlists, and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
